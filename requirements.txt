@@ -1,14 +1,14 @@
 
-fastapi
-uvicorn
-sqlalchemy
-python-dotenv
-pwdlib[argon2]
-PyJWT
-slowapi
-httpx
-pytest
-bandit
-pip-audit
-azure-identity
-azure-keyvault-secrets
+fastapi==0.168.5
+uvicorn==0.58.0
+SQLAlchemy==2.1.10
+python-dotenv==1.2.5
+pwdlib[argon2]==0.4.2
+PyJWT==2.15.1
+slowapi==0.1.10
+httpx==0.29.0
+pytest==9.2.0
+bandit==1.9.4
+pip-audit==2.10.1
+azure-identity==1.27.1
+azure-keyvault-secrets==4.12.0

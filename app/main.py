@@ -127,7 +127,7 @@ def login(
 
     return {
         "access_token": token,
-        "token_type": "bearer" # nosec B105 - OAuth token type, not a password
+        "token_type": "bearer" # nosec B105
     }
 
 
