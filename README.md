@@ -1,6 +1,8 @@
 
 # SecureAPI CloudSec Platform
 
+[![SecureAPI CloudSec Security Pipeline](https://github.com/Rahul183269/SecureAPI-CloudSec/actions/workflows/security.yml/badge.svg?branch=master)](https://github.com/Rahul183269/SecureAPI-CloudSec/actions/workflows/security.yml)
+
 A hands-on security engineering project demonstrating API security,
 Azure cloud security architecture, AI security guardrails and
 automated security testing.
