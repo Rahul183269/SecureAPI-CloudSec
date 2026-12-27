@@ -21,3 +21,24 @@ htmlcov/
 
 # Security reports
 security-reports/
+# Local database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment and secrets
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.vscode/
+
+# Coverage
+.coverage
+htmlcov/
