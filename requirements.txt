@@ -10,3 +10,5 @@ httpx
 pytest
 bandit
 pip-audit
+azure-identity
+azure-keyvault-secrets
